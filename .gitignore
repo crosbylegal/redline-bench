@@ -10,6 +10,7 @@ benchmark/
 jobs/
 runs/
 reproduce_out/
+rollouts/
 metrics_summary.json
 *.zip
 
